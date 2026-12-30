@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Coaching & Tuition Centre System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header class="header">
+        <button class="sidebar-toggle" aria-label="Toggle navigation" aria-controls="sidebar" aria-expanded="true">
+            ☰
+        </button>
+        <h1 class="logo">Coaching Centre</h1>
+        <nav class="header-nav">
+            <a href="#" data-page="home">Home</a>
+            <a href="#" data-page="about">About</a>
+            <a href="#" data-page="features">Features</a>
+            <a href="#" data-page="services">Services</a>
+            <a href="#" data-page="contact">Contact Us</a>
+            <button id="dynamicBtn" class="btn-primary">Do you want to make this DYNAMIC?</button>
+        </nav>
+        <div class="user-info">
+            <span id="currentUser">Guest</span>
+            <select id="roleSwitcher">
+                <option value="guest">Guest</option>
+                <option value="owner">Owner</option>
+                <option value="teacher">Teacher</option>
+                <option value="student">Student</option>
+                <option value="parent">Parent</option>
+                <option value="admin">Super Admin</option>
+            </select>
+        </div>
+    </header>
+
+    <aside id="sidebar" class="sidebar" aria-label="Main navigation">
+        <nav>
+            <ul class="menu">
+                <li class="menu-section">Management</li>
+                <li><a href="#" data-page="dashboard">Dashboard</a></li>
+                <li><a href="#" data-page="students">Students</a></li>
+                <li><a href="#" data-page="parents">Parents</a></li>
+                <li><a href="#" data-page="courses">Courses</a></li>
+                <li><a href="#" data-page="batches">Batches</a></li>
+                <li><a href="#" data-page="teachers">Teachers</a></li>
+                <li><a href="#" data-page="timetable">Timetable</a></li>
+                <li><a href="#" data-page="admissions">Admissions</a></li>
+                <li><a href="#" data-page="attendance">Attendance</a></li>
+                <li><a href="#" data-page="tests">Tests</a></li>
+                <li><a href="#" data-page="marks">Marks</a></li>
+                <li><a href="#" data-page="materials">Study Material</a></li>
+                <li><a href="#" data-page="feePlans">Fee Plans</a></li>
+                <li><a href="#" data-page="feeInvoices">Fee Invoices</a></li>
+                <li><a href="#" data-page="payments">Payments</a></li>
+                <li><a href="#" data-page="teacherShares">Teacher Shares</a></li>
+                <li><a href="#" data-page="messages">Messages</a></li>
+                <li><a href="#" data-page="inquiries">Inquiries</a></li>
+                <li><a href="#" data-page="expenses">Expenses</a></li>
+                <li><a href="#" data-page="users">Users & Roles</a></li>
+                <li><a href="#" data-page="branches">Branches</a></li>
+                <li><a href="#" data-page="settings">Settings</a></li>
+                <li><a href="#" data-page="notifications">Notifications</a></li>
+                <li><a href="#" data-page="auditLog">Audit Log</a></li>
+                <li><a href="#" data-page="contactMessages">Contact Messages</a></li>
+                <li><a href="#" data-page="tenants">Tenants</a></li>
+                <li><a href="#" data-page="plans">Plans</a></li>
+                <li><a href="#" data-page="subscriptions">Subscriptions</a></li>
+                <li><a href="#" data-page="subscriptionPayments">Subscription Payments</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <main id="main" class="main-content" tabindex="-1">
+        <!-- Content injected by app.js -->
+    </main>
+
+    <footer class="footer">
+        <p>&copy; <span id="year"></span> Coaching Centre. All rights reserved.</p>
+    </footer>
+
+    <script src="./js/data.js"></script>
+    <script src="./js/app.js"></script>
+</body>
+</html>

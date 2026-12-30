@@ -1,2 +1,5 @@
-# codeaibc-amna-coachingsystem
-coachingsystem by Amna Arain
+# coachingsystem
+
+Built by **Amna Arain** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/amna/coachingsystem/
